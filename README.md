@@ -2,18 +2,11 @@
 > **A Next-Generation 3D WebGL Command Center & Interactive Robotic Exhibition Dashboard**
 
 <p align="left">
-  <a href="https://your-live-demo-link.vercel.app" target="_blank">
+  <a href="https://3drobo.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Cybernetic_Stage_Showroom-00f0ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-  </a>
-  <a href="https://your-live-demo-link.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/⚡_PERFORMANCE-60_FPS_WebGL-39ff14?style=for-the-badge" alt="Performance" />
-  </a>
-  <a href="https://your-live-demo-link.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/⚛️_FRAMEWORK-React_18-bd00ff?style=for-the-badge" alt="React 18" />
   </a>
 </p>
 
-🔗 **Live Showroom Preview**: [https://cybernetic-stage-showroom.vercel.app](https://your-live-demo-link.vercel.app) *(Dummy URL — replace with your deployed link)*
 
 ---
 
@@ -133,11 +126,11 @@ Finally, Three.js passes the scene data to the computer's Graphics Processing Un
 ## 🛠️ Detailed Breakdown of the 3D Production Pipeline
 
 ```mermaid
-flowchart LR
-    A[CGTrader.com] -->|Static Mesh| B[Mixamo.com]
-    B -->|Skeleton & Animations| C[Blender]
-    C -->|Format Export & Fixes| D[glTF Viewer]
-    D -->|Validated WebGL Asset| E[React Three Fiber Canvas]
+flowchart TD
+    A["CGTrader.com"] -->|Static Mesh| B["Mixamo.com"]
+    B -->|Skeleton & Animations| C["Blender"]
+    C -->|Format Export & Fixes| D["glTF Viewer"]
+    D -->|Validated WebGL Asset| E["React Three Fiber Canvas"]
 ```
 
 1. **Mesh Sourcing (CGTrader)**:
